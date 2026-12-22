@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Pixel — Игровая студия</title>
+  <meta name="description" content="Night Pixel создаёт атмосферные игры о темноте, звёздах и секретах.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2311111d'/%3E%3Ctext x='7' y='21' fill='%23bd94ff' font-family='Georgia' font-size='14'%3ENP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Главная навигация">
+      <a class="brand" href="index.html" aria-label="Night Pixel — главная">
+        <span class="brand-mark">N<span>P</span></span>
+        <span>NIGHT PIXEL</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a class="active" href="index.html">Главная</a>
+        <a href="#games">Игры</a>
+        <a href="#about">О студии</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Independent game studio</p>
+        <h1>Миры, которые<br><em>остаются с тобой</em></h1>
+        <p class="hero-copy">Мы создаём атмосферные истории для тех, кто любит исследовать неизвестное.</p>
+        <a class="primary-button" href="#games">Наши игры <b>↗</b></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="hero-sun"></div>
+        <div class="hero-mountains mountain-back"></div>
+        <div class="hero-mountains mountain-front"></div>
+        <div class="hero-runner"></div>
+      </div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Наши проекты</p>
+          <h2>Выбери свой мир</h2>
+        </div>
+        <p>Три истории. Три измерения.<br>Один стиль.</p>
+      </div>
+
+      <div class="game-grid">
+        <a class="game-card" href="void-tide.html">
+          <div class="cover void-cover">
+            <div class="cover-noise"></div>
+            <div class="void-planet"></div>
+            <div class="void-ship"></div>
+            <span class="cover-tag">Приключение</span>
+            <div class="cover-title">VOID<br><strong>TIDE</strong></div>
+          </div>
+          <div class="game-info">
+            <div>
+              <p>2026 · Космическая драма</p>
+              <h3>Void Tide</h3>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="game-card" href="last-signal.html">
+          <div class="cover signal-cover">
+            <div class="cover-noise"></div>
+            <div class="signal-sun"></div>
+            <div class="signal-tower"></div>
+            <span class="cover-tag">Триллер</span>
+            <div class="cover-title">LAST<br><strong>SIGNAL</strong></div>
+          </div>
+          <div class="game-info">
+            <div>
+              <p>2025 · Постапокалипсис</p>
+              <h3>Last Signal</h3>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="game-card" href="moonfall.html">
+          <div class="cover moon-cover">
+            <div class="cover-noise"></div>
+            <div class="moonfall-moon"></div>
+            <div class="moonfall-castle"></div>
+            <span class="cover-tag">Action RPG</span>
+            <div class="cover-title">MOON<br><strong>FALL</strong></div>
+          </div>
+          <div class="game-info">
+            <div>
+              <p>2027 · Тёмное фэнтези</p>
+              <h3>Moonfall</h3>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow"><span></span> О студии</p>
+      <h2>Маленькая команда.<br><em>Бесконечные миры.</em></h2>
+      <p>Night Pixel — независимая студия из трёх разработчиков. Мы верим, что лучшие игры рождаются из простых идей и большого количества света в темноте.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">N<span>P</span></span><span>NIGHT PIXEL</span></a>
+    <p>© 2026 Night Pixel Studio</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
